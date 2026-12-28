@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}*{box-sizing:border-box}</style>
+<title>Para você, Sara</title>
+<meta name="claude:search" content="Carta de amor e aniversário em português, com envelope que abre ao toque, música de caixinha de música e pétalas caindo.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Dancing+Script:wght@600&display=swap">
+<style>
+/* envelope centrado, que dá lugar a uma folha de carta */
+:root{--fundo:#f6dde2;--papel:#fffaf7;--tinta:#4a2430;--rosa:#c85b74;--rosa2:#eeb3c0;--vinho:#8e2f49;
+--titulo:'Dancing Script',cursive;--texto:'Cormorant Garamond',Georgia,serif}
+body{background:var(--fundo);color:var(--tinta);font-family:var(--texto);min-height:100vh}
+main{position:relative;z-index:1;padding-block:32px 96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#capa{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center}
+h1{font-family:var(--titulo);color:var(--vinho);font-size:clamp(2rem,8vw,3rem);margin:0;text-wrap:balance}
+#env{position:relative;width:min(340px,100%);aspect-ratio:3/2;border:0;padding:0;background:var(--rosa2);border-radius:6px;cursor:pointer;box-shadow:0 18px 40px #8e2f4940}
+#env svg{display:block;width:100%;height:100%}
+#aba{transform-origin:50% 0;transition:transform .7s ease}
+#env.aberto #aba{transform:scaleY(-.75)}
+button:focus-visible{outline:3px solid var(--vinho);outline-offset:4px}
+.dica{font-size:1.25rem;font-style:italic;margin:0}
+article{max-width:640px;margin:0 auto;background:var(--papel);padding:clamp(24px,7vw,64px);border-radius:4px;box-shadow:0 20px 50px #8e2f4933;font-size:1.3rem;line-height:1.65;font-weight:500;animation:sobe 1.2s ease}
+@keyframes sobe{from{opacity:.2;transform:translateY(40px)}}
+article h2{font-family:var(--titulo);color:var(--vinho);font-size:2rem;line-height:1.3;margin:0 0 24px}
+article p{margin:0 0 1.1em}
+.fim{font-family:var(--titulo);color:var(--vinho);font-size:1.7rem;text-align:right;line-height:1.5;margin-top:32px}
+.niver{text-align:center;font-size:2.3rem}
+#som{position:fixed;z-index:3;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--vinho);color:var(--papel);border:0;border-radius:99px;padding:12px 18px;font:600 1rem var(--texto);cursor:pointer}
+.petala{position:fixed;top:-30px;width:14px;height:18px;background:var(--rosa);border-radius:80% 0 80% 0;opacity:.45;pointer-events:none;animation:cai linear infinite}
+@keyframes cai{to{transform:translate(60px,110vh) rotate(420deg)}}
+@media(prefers-reduced-motion:reduce){.petala{display:none}article{animation:none}}
+</style>
+<main>
+<section id="capa">
+<h1>Para você, Sara Amorim Viana</h1>
+<button id="env" aria-label="Abrir a carta">
+<svg viewBox="0 0 300 200" aria-hidden="true">
+<path d="M0 0L150 115L300 0V200H0Z" fill="#f3c3ce"/><path d="M0 200L120 95M300 200L180 95" stroke="#c85b74" stroke-width="2" fill="none"/>
+<path id="aba" d="M0 0H300L150 118Z" fill="#e79bac"/>
+<path d="M150 140C105 112 122 82 150 102C178 82 195 112 150 140Z" fill="#8e2f49"/>
+</svg></button>
+<p class="dica">Toque no envelope e aumente o som</p>
+</section>
+<article id="carta" hidden tabindex="-1">
+<h2>Para você, Sara Amorim Viana</h2>
+<p>Eu não sou a pessoa mais fácil de lidar quando o assunto é colocar tudo o que eu sinto em palavras bonitas, mas hoje eu precisava tentar de verdade. Não para fazer um discurso difícil nem para usar termos que parecem de outro mundo. Porque o que eu sinto por você também não tem pressa. Tem peso, tem permanência e tem aquela certeza silenciosa de que você virou parte do meu chão.</p>
+<p>A gente nunca se viu pessoalmente, e às vezes eu ainda paro para pensar no quanto isso é curioso. Tanta gente mora na mesma cidade, cruza a mesma rua, divide o mesmo espaço e mesmo assim não se enxerga de verdade. A gente, do outro lado da tela, se fala todos os dias e construiu um vínculo que não depende de quilômetros encurtados para ser real. Cada mensagem que chega, cada áudio, cada conversa no meio do cansaço, cada silêncio compartilhado virou um tijolo dessa relação. Eu amo você na distância que existe hoje, mas amo ainda mais a vontade teimosa de transformar essa distância em memória presencial.</p>
+<p>Quando eu digo que amo você, eu não estou falando de um amor raso, daqueles que só aparecem quando tudo está fácil ou quando o clima ajuda. Eu amo você de um jeito que envolve admiração, respeito, desejo de cuidar e uma entrega que eu não costumo ter com facilidade. Amor, para mim, é escolher ficar mesmo quando a rotina aperta. É olhar para alguém e não querer recortar os cantos que fogem do padrão. É entender que amar de verdade não é tentar domesticar o outro, mas aprender a ler o idioma próprio dele.</p>
+<p>E o seu idioma, Sara, é um dos mais fascinantes que eu já conheci. Eu amo o seu jeito meio brutinho, essa franqueza direta que não pede desculpa por existir. Você não precisa fingir doçura para agradar plateia, não precisa mascarar o que pensa para caber no conforto dos outros. Tem uma beleza enorme em alguém que fala o que sente sem rodeios, que tem pulso firme e que não se esconde atrás de meias palavras.</p>
+<p>Eu amo ainda mais o quanto você é independente. Você sabe o que quer, não fica esperando que o mundo resolva a sua vida no seu lugar e não se apoia em muletas emocionais. Ver alguém que trabalha, que se esforça, que cai, levanta e continua construindo o próprio caminho me dá um orgulho danado. A sua dedicação não é vaidade, é respeito por si mesma. E eu amo o fato de você ter essa força de quem não precisa de ninguém para se sustentar porque, quando você escolhe estar comigo, isso tem um valor imenso.</p>
+<p>Também amo a sua forma de olhar para aquilo que não se vê. As suas crenças sobre energias espirituais, a sua leitura sensível do mundo, essa sua antena ligada em coisas que muita gente ignora por pura pressa ou ceticismo, tudo isso faz parte de quem você é. Eu amo respeitar o seu universo, ouvir o que você sente sobre símbolos, sinais e proteção, e perceber que você carrega uma espiritualidade muito sua, que te ajuda a atravessar dias pesados sem perder o rumo.</p>
+<p>E, no meio de tanta firmeza, existe o meu tesouro favorito, o lado fofo que você esconde do resto do mundo. Você costuma guardar essa parte bem fechada, como se só servisse para quem passou no teste do tempo, e eu sinto um privilégio enorme cada vez que consigo tirar isso de você. Quando a sua guarda baixa, quando a dureza dá lugar a um comentário carinhoso, a um jeito manhoso que você tenta disfarçar, eu tenho a sensação de que ganhei o dia inteiro. Trazer esse lado seu à tona é uma das coisas que mais me fazem sentir vivo.</p>
+<p>Nesse dia 28 de dezembro, eu quero que você leia esta folha inteira sabendo que o meu amor por você não é um detalhe do meu ano. Mesmo errando palavras, mesmo tropeçando às vezes na hora de me expressar, a verdade é simples e gigante, eu te amo inteira, do seu jeito brutinho à sua doçura escondida, da sua independência firme às suas crenças, em cada dia que já passou e em todos os que ainda vamos viver.</p>
+<p class="fim niver">Feliz aniversário!</p>
+<p class="fim">Com todo o meu amor,<br>Gabriel Fernandes dos Santos</p>
+</article>
+</main>
+<button id="som" hidden>Pausar música</button>
+<script>
+for(let i=0;i<16;i++){const p=document.createElement('span');p.className='petala';p.style.left=(i*6.4)+'vw';p.style.animationDuration=(9+i*7%8)+'s';p.style.animationDelay=-(i*5%13)+'s';document.body.appendChild(p)}
+// Melodia original, valsa de caixinha de música: [nota MIDI, duração em tempos]
+const mel=[[76,1],[79,1],[84,1],[83,2],[79,1],[81,1],[84,1],[81,1],[79,3],[77,1],[81,1],[86,1],[84,2],[81,1],[79,1],[76,1],[74,1],[76,3],
+[76,1],[79,1],[84,1],[88,2],[86,1],[84,1],[81,1],[84,1],[83,3],[81,1],[77,1],[81,1],[79,2],[76,1],[74,1],[79,1],[83,1],[84,3]];
+const baixo=[[48,55,64],[43,50,59],[45,52,60],[48,55,64],[41,48,57],[45,52,60],[43,50,59],[48,55,64],
+[48,55,64],[45,52,60],[41,48,57],[43,50,59],[41,48,57],[48,55,64],[43,50,59],[48,55,64]];
+const T=.46,dur=baixo.length*3*T;let ac,saida,prox,timer;
+function nota(m,t,v){const f=440*2**((m-69)/12);[[1,1],[3,.18]].forEach(([h,a])=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f*h;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v*a,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+1.8/h**.5);o.connect(g).connect(saida);o.start(t);o.stop(t+2)})}
+function volta(t){let x=t;for(const[m,d]of mel){nota(m,x,.16);x+=d*T}baixo.forEach((c,i)=>c.forEach((m,j)=>nota(m,t+(i*3+j)*T,.07)))}
+function agenda(){while(prox<ac.currentTime+2){volta(prox);prox+=dur+T}}
+const som=document.getElementById('som');
+function tocar(){try{if(!ac){const C=window.AudioContext||window.webkitAudioContext;ac=new C();saida=ac.createGain();saida.connect(ac.destination);prox=ac.currentTime+.1;timer=setInterval(agenda,500);agenda()}ac.resume();som.textContent='Pausar música'}catch(e){som.textContent='Sem som neste aparelho'}}
+som.onclick=()=>{if(ac&&ac.state==='running'){ac.suspend();som.textContent='Tocar música'}else tocar()};
+document.getElementById('env').onclick=function(){if(this.disabled)return;this.disabled=true;this.classList.add('aberto');tocar();setTimeout(()=>{capa.hidden=true;carta.hidden=false;som.hidden=false;scrollTo(0,0);carta.focus({preventScroll:true})},900)};
+</script>
+</html>
